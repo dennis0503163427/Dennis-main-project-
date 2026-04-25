@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forgot Password</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left">
+        <h3 class="logo">Password Recovery</h3>
+    </div>
+
+    <div class="right">
+        <form id="forgotForm">
+
+            <h1>Recover Account</h1>
+
+            <label>Email or Phone</label>
+            <input type="text" id="userInput" required>
+
+            <label>Answer Security Question 1</label>
+            <input type="text" id="ans1" required>
+
+            <label>Answer Security Question 2</label>
+            <input type="text" id="ans2" required>
+
+            <label>New Password</label>
+            <input type="password" id="newPass" required>
+
+            <button type="submit">Reset Password</button>
+
+            <p class="register">
+                Back to <a href="index.html">Login</a>
+            </p>
+
+        </form>
+    </div>
+
+</div>
+
+<script src="forgot.js"></script>
+</body>
+</html>
